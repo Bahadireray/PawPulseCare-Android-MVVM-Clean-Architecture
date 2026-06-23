@@ -1,0 +1,2 @@
+-keep class com.example.pawpulsecare.data.remote.dto.** { *; }
+-keep class com.example.pawpulsecare.data.local.entity.** { *; }

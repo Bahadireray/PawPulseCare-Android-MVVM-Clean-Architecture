@@ -1,0 +1,97 @@
+{
+  "pets": [
+    {
+      "id": "PET-001",
+      "name": "MIA",
+      "type": "DOG",
+      "breed": "Golden Retriever",
+      "gender": "FEMALE",
+      "birthDate": "2021-03-15",
+      "ageLabel": "5 years 3 months",
+      "weight": 26.4,
+      "targetWeight": 24.0,
+      "microchipNumber": "900215000123456",
+      "allergies": ["Chicken", "Corn"],
+      "ownerName": "Ece Yılmaz",
+      "primaryVetName": "Dr. Ayşe Yıldız",
+      "profileImageName": "mia_profile.jpg"
+    },
+    {
+      "id": "PET-002",
+      "name": "KARAMEL",
+      "type": "CAT",
+      "breed": "British Shorthair",
+      "gender": "MALE",
+      "birthDate": "2022-08-02",
+      "ageLabel": "3 years 10 months",
+      "weight": 5.2,
+      "targetWeight": 5.0,
+      "microchipNumber": "900215000654321",
+      "allergies": ["None"],
+      "ownerName": "Ece Yılmaz",
+      "primaryVetName": "Dr. Ayşe Yıldız",
+      "profileImageName": "karamel_profile.jpg"
+    },
+    {
+      "id": "PET-003",
+      "name": "LEO",
+      "type": "DOG",
+      "breed": "Beagle",
+      "gender": "MALE",
+      "birthDate": "2020-11-20",
+      "ageLabel": "5 years 7 months",
+      "weight": 12.8,
+      "targetWeight": 12.5,
+      "microchipNumber": "900215000998877",
+      "allergies": ["Beef"],
+      "ownerName": "Ece Yılmaz",
+      "primaryVetName": "Dr. Mehmet Can",
+      "profileImageName": "leo_profile.jpg"
+    }
+  ],
+  "vaccines": [
+    {"id":"VAC-001","petId":"PET-001","name":"Core Combo Vaccine","date":"2026-06-21","status":"COMPLETED","veterinarianName":"Dr. Ayşe Yıldız","reminderDaysBefore":2,"note":"Annual combo shot"},
+    {"id":"VAC-002","petId":"PET-001","name":"Rabies Vaccine","date":"2026-07-24","status":"UPCOMING","veterinarianName":"Dr. Ayşe Yıldız","reminderDaysBefore":2,"note":"Annual rabies booster"},
+    {"id":"VAC-003","petId":"PET-001","name":"Leptospirosis Vaccine","date":"2026-07-28","status":"UPCOMING","veterinarianName":"Dr. Ayşe Yıldız","reminderDaysBefore":3,"note":"Second dose"},
+    {"id":"VAC-004","petId":"PET-002","name":"Feline Leukemia Vaccine","date":"2026-07-05","status":"UPCOMING","veterinarianName":"Dr. Ayşe Yıldız","reminderDaysBefore":2,"note":"Recommended for outdoor exposure"},
+    {"id":"VAC-005","petId":"PET-003","name":"Kennel Cough Vaccine","date":"2026-06-11","status":"OVERDUE","veterinarianName":"Dr. Mehmet Can","reminderDaysBefore":2,"note":"Overdue booster"}
+  ],
+  "appointments": [
+    {"id":"APP-001","petId":"PET-001","clinicName":"Pati Klinik","veterinarianName":"Dr. Ayşe Yıldız","appointmentDate":"2026-06-27T16:00:00","time":"16:00","reason":"General checkup","address":"Kadıköy / İstanbul","status":"PLANNED"},
+    {"id":"APP-002","petId":"PET-002","clinicName":"Pati Klinik","veterinarianName":"Dr. Ayşe Yıldız","appointmentDate":"2026-06-29T11:00:00","time":"11:00","reason":"Dental control","address":"Kadıköy / İstanbul","status":"PLANNED"},
+    {"id":"APP-003","petId":"PET-003","clinicName":"Acil Vet 24","veterinarianName":"Dr. Mehmet Can","appointmentDate":"2026-06-21T18:00:00","time":"18:00","reason":"Parasite control","address":"Ataşehir / İstanbul","status":"COMPLETED"}
+  ],
+  "reminders": [
+    {"id":"REM-001","petId":"PET-001","type":"FOOD","title":"Morning food","description":"Salmon dry food - 250 gr","time":"08:00","repeatLabel":"Daily","isActive":true},
+    {"id":"REM-002","petId":"PET-001","type":"FOOD","title":"Evening food","description":"Salmon dry food - 250 gr","time":"19:00","repeatLabel":"Daily","isActive":true},
+    {"id":"REM-003","petId":"PET-001","type":"MEDICINE","title":"Parasite medicine","description":"1 tablet after food","time":"09:00","repeatLabel":"5 days","isActive":true},
+    {"id":"REM-004","petId":"PET-002","type":"FOOD","title":"Wet food","description":"Sensitive stomach formula","time":"20:00","repeatLabel":"Daily","isActive":false}
+  ],
+  "healthRecords": [
+    {"id":"HLT-001","petId":"PET-001","type":"VETERINARY_CHECK","title":"Veterinary checkup","description":"General health check completed. Weight and dental status reviewed.","date":"2026-06-12","veterinarianName":"Dr. Ayşe Yıldız"},
+    {"id":"HLT-002","petId":"PET-001","type":"VACCINE","title":"Core Combo Vaccine","description":"Annual combo shot completed.","date":"2026-06-21","veterinarianName":"Dr. Ayşe Yıldız"},
+    {"id":"HLT-003","petId":"PET-001","type":"NOTE","title":"Allergy note","description":"Chicken-based treats should be avoided.","date":"2026-05-30","veterinarianName":null},
+    {"id":"HLT-004","petId":"PET-002","type":"VETERINARY_CHECK","title":"Dental control","description":"Mild tartar observed. Cleaning suggested.","date":"2026-05-24","veterinarianName":"Dr. Ayşe Yıldız"}
+  ],
+  "weightRecords": [
+    {"id":"WGT-001","petId":"PET-001","weight":25.8,"date":"2026-05-01","note":"Monthly check"},
+    {"id":"WGT-002","petId":"PET-001","weight":26.0,"date":"2026-05-15","note":"Stable"},
+    {"id":"WGT-003","petId":"PET-001","weight":26.4,"date":"2026-06-22","note":"Slight increase"},
+    {"id":"WGT-004","petId":"PET-002","weight":5.1,"date":"2026-06-01","note":"Normal"},
+    {"id":"WGT-005","petId":"PET-002","weight":5.2,"date":"2026-06-22","note":"Normal"}
+  ],
+  "emergencyVets": [
+    {"id":"VET-001","clinicName":"Pati Acil Veteriner","veterinarianName":"Dr. Nida Erdem","phone":"0216 555 55 55","address":"Kadıköy / İstanbul","distanceKm":2.4,"isOpen":true,"latitude":40.9871,"longitude":29.0275},
+    {"id":"VET-002","clinicName":"VetLife 24 Clinic","veterinarianName":"Dr. Deniz Arslan","phone":"0216 444 00 24","address":"Ataşehir / İstanbul","distanceKm":5.8,"isOpen":true,"latitude":40.9903,"longitude":29.1021}
+  ],
+  "calendarEvents": [
+    {"id":"CAL-001","petId":"PET-001","title":"Veterinary Checkup","date":"2026-06-27","time":"16:00","type":"APPOINTMENT"},
+    {"id":"CAL-002","petId":"PET-001","title":"Rabies Vaccine","date":"2026-07-24","time":"10:00","type":"VACCINE"},
+    {"id":"CAL-003","petId":"PET-001","title":"Evening food","date":"2026-06-22","time":"19:00","type":"FOOD"},
+    {"id":"CAL-004","petId":"PET-002","title":"Dental Control","date":"2026-06-29","time":"11:00","type":"APPOINTMENT"}
+  ],
+  "syncItems": [
+    {"id":"SYN-001","entityName":"WeightRecord","description":"Mia weight record created offline","status":"PENDING","updatedAt":"2026-06-22T20:10:00"},
+    {"id":"SYN-002","entityName":"HealthRecord","description":"Karamel dental note waiting for upload","status":"FAILED","updatedAt":"2026-06-21T18:00:00"}
+  ]
+}
